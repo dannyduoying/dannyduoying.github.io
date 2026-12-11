@@ -1,3 +1,4 @@
+
 ---
 layout: archive
 title: "Publications"
@@ -5,32 +6,29 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{https://scholar.google.com/citations?user=_A5-3EIAAAAJ&hl=en&oi=ao}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<h2>Working Papers</h2>
 
-{% include base_path %}
+<ol>
+  <li>
+    <strong>Ying, Duoduo D.</strong> &amp; Xu, H. (2026).
+    <b>Efficient Representation and Construction of Space-Filling Designs via a Double Stratification Enumerator.</b>
+    <i>Under major revision at Journal of the Royal Statistical Society: Series B.</i>
+  </li>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+  <br>
 
+  <li>
+    <strong>Ying, Duoduo D.</strong>, Vazquez, A. &amp; Xu, H. (2026).
+    <b>Prompt Engineering Using Order-of-Addition Experiments: An Application to Generating Two-Level Fractional Factorial Designs.</b>
+    <i>Submitted.</i>
+    <a href="https://arxiv.org/abs/2607.05537">[arXiv]</a>
+  </li>
 
+  <br>
 
+  <li>
+    Onyambu, S., <strong>Ying, Duoduo D.</strong>, Toledo, J. &amp; Xu, H. (2026).
+    <b>A Kriging-Based Adaptive-Region Global Optimization Method with Application to Hyperparameter Tuning for Deep Neural Networks.</b>
+    <i>In preparation.</i>
+  </li>
+</ol>
