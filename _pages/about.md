@@ -22,6 +22,7 @@ Currently in my PhD, I have the privilege of working with Dr. Hongquan Xu. A big
 - Order-of-Addition Experiments
 
 **News and Upcoming Activities**
+- [Nov, 2026]  I had the opportunity to present our work titled "Prompt Engineering Using Order-of-Addition Experiments: An Application to Generating Two-Level Fractional Factorial Designs" as a poster at Statistical Foundations of AI Conference in UC Santa Barbara. Such a beautiful campus and meaningful time catching up with everyone at the conference!
 - [May, 2026]  Thank you Design and Analysis of Experiments Conference at Rutgers University for the opportunity to present our project titled "Efficient Representation and Construction of Space-Filling Designs via a Double Stratification Enumerator"! I am grateful for the many helpful feedback and encouragements. 
 - [Feb, 2025]  I just finished my Oral Exam! I could not have done it with my supportive committee - Dr. Hongquan Xu, Dr. Qing Zhou, Dr. Yingnian Wu, and Dr. Xiaowu Dai.
 
