@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-Hello friend! My name is DuoDuo Ying. You can also call me Danny. I am currently a fourth year PhD candidate at the Department of Statistics and Data Science at UCLA, where I also completed the Master of Applied Statistics and Data Science (MASDS) program and my Economics major and Statistics minor. Needless to say, Go Bruins!
+Hello friend! My name is DuoDuo Ying. You can also call me Danny. I am currently a fourth year PhD candidate at the Department of Statistics and Data Science at UCLA, where I also completed the Master of Applied Statistics and Data Science (MASDS) program and BA in Economics and minor in Statistics. I am really grateful for UCLA and the opportunity to learn here! 
 
-Currently in my PhD, I have the privilege of working with Dr. Hongquan Xu. My research focuses on space-filling designs and their applications in machine learning. Specifically, I develop space-filling designs with good projection properties and tools to better systematically rank designs. I also work on order-of-addition experiments with applications in prompt engineering. If you are interested in these topics, I would love to chat!
+Currently in my PhD, I have the privilege of working with Dr. Hongquan Xu. A big part of my research focuses on efficient construction of space-filling designs for problems in machine learning, such as hyperparameter optimization. Recently, I worked on applying order-of-addition experiments to optimize prompts for Large Language Models. If you are also interested in these topics, feel free to email me! 
 
 **Education**
 - University of California, Los Angeles
@@ -22,11 +22,11 @@ Currently in my PhD, I have the privilege of working with Dr. Hongquan Xu. My re
 - Order-of-Addition Experiments
 
 **News and Upcoming Activities**
-- [May, 2026]  Thank you Design and Analysis of Experiments Conference at Rutgers University for the opportunity to present our project titled "Efficient Representation and Construction of Space-Filling Designs via a Double Stratification Enumerator"! So grateful for everyone's feedback and encouragements.
-- [Feb, 2025]  I just finished my Oral Exam with my supportive committee - Dr. Hongquan Xu, Dr. Qing Zhou, Dr. Yingnian Wu, and Dr. Xiaowu Dai.
+- [May, 2026]  Thank you Design and Analysis of Experiments Conference at Rutgers University for the opportunity to present our project titled "Efficient Representation and Construction of Space-Filling Designs via a Double Stratification Enumerator"! I am grateful for the many helpful feedback and encouragements. 
+- [Feb, 2025]  I just finished my Oral Exam! I could not have done it with my supportive committee - Dr. Hongquan Xu, Dr. Qing Zhou, Dr. Yingnian Wu, and Dr. Xiaowu Dai.
 
 **Manuscripts submitted for publication or in preparation**
-- Ying, D.D. and Xu, H. (2026+). Efficient Representation and Construction of Space-Filling Designs via a Double Stratification Enumerator. Under Major Revision at the Journal of the Royal Statistical Society: Series B.
-- Ying, D.D., Vazquez, A. and Xu, H. (2026+). Prompt engineering using order-of-addition experiments: An application to generating two-level fractional factorial designs. Submitted.
+- **Ying, D.D.** and Xu, H. (2026+). Efficient Representation and Construction of Space-Filling Designs via a Double Stratification Enumerator. Under Major Revision at the Journal of the Royal Statistical Society: Series B.
+- **Ying, D.D.**, Vazquez, A. and Xu, H. (2026+). Prompt engineering using order-of-addition experiments: An application to generating two-level fractional factorial designs. Submitted.
 
 
